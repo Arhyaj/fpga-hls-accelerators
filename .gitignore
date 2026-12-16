@@ -1,0 +1,8 @@
+hls_isqrt_*/
+**/hls_isqrt_*/
+*.log
+*.jou
+.Xil/
+test_isqrt
+test_isqrt.exe
+__pycache__/
